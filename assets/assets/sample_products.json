@@ -1,0 +1,50 @@
+[
+  {
+    "id": "p1",
+    "name": "Minimalist Chair",
+    "price": 79.99,
+    "category": "Furniture",
+    "image": "https://picsum.photos/800/600?random=1",
+    "description": "A clean, minimalist chair that fits modern interiors. Comfortable padding and walnut legs."
+  },
+  {
+    "id": "p2",
+    "name": "Smart Lamp",
+    "price": 49.5,
+    "category": "Electronics",
+    "image": "https://picsum.photos/800/600?random=2",
+    "description": "A warm LED lamp with touch control and adjustable brightness. Perfect for desks."
+  },
+  {
+    "id": "p3",
+    "name": "Running Shoes",
+    "price": 119.0,
+    "category": "Fashion",
+    "image": "https://picsum.photos/800/600?random=3",
+    "description": "Lightweight running shoes with breathable fabric and responsive cushioning."
+  },
+  {
+    "id": "p4",
+    "name": "Wireless Headphones",
+    "price": 159.99,
+    "category": "Electronics",
+    "image": "https://picsum.photos/800/600?random=4",
+    "description": "Premium wireless headphones with noise cancellation and 30-hour battery life."
+  },
+  {
+    "id": "p5",
+    "name": "Coffee Table",
+    "price": 299.0,
+    "category": "Furniture",
+    "image": "https://picsum.photos/800/600?random=5",
+    "description": "Modern glass coffee table with metal frame. Perfect centerpiece for any living room."
+  },
+  {
+    "id": "p6",
+    "name": "Smartwatch",
+    "price": 249.99,
+    "category": "Electronics",
+    "image": "https://picsum.photos/800/600?random=6",
+    "description": "Advanced fitness tracking smartwatch with heart rate monitor and GPS."
+  }
+]
