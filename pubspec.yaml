@@ -1,0 +1,31 @@
+name: shopease
+description: A portfolio E-commerce web app built with Flutter and Firebase (ShopEase).
+publish_to: 'none'
+version: 0.1.0
+environment:
+  sdk: '>=2.18.0 <3.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  provider: ^6.0.5
+  google_fonts: ^5.0.0
+  http: ^1.1.0
+  flutter_svg: ^1.1.6
+  # Firebase (placeholders - configure via FlutterFire)
+  # firebase_core: ^2.32.0
+  # firebase_auth: ^5.1.0
+  # cloud_firestore: ^5.0.0
+  # firebase_storage: ^12.0.0
+  # For web JS interop for Razorpay
+  js: ^0.6.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/sample_products.json
