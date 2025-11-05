@@ -9,7 +9,7 @@
 
 **A modern, responsive e-commerce web application built with Flutter Web**
 
-[🚀 Live Demo](https://your-demo-url-here.com) • [📱 Features](#-features) • [🛠️ Installation](#️-installation) • [📖 Documentation](#-documentation)
+[🚀 Live Demo](https://shiva9756ss-tech.github.io/shopease) • [📱 Features](#-features) • [🛠️ Installation](#️-installation) • [📖 Documentation](#-documentation)
 
 </div>
 
@@ -60,7 +60,7 @@ ShopEase is a fully functional e-commerce web application showcasing modern Flut
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/yourusername/shopease.git
+git clone https://github.com/shiva9756ss-tech/shopease.git
 cd shopease
 ```
 
@@ -183,9 +183,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Contact
 
-**Your Name** - [@yourusername](https://twitter.com/yourusername) - your.email@example.com
+**Shiva Kumar** - [@shiva9756ss-tech](https://github.com/shiva9756ss-tech) - shiva9756ss.tech@gmail.com
 
-Project Link: [https://github.com/yourusername/shopease](https://github.com/yourusername/shopease)
+Project Link: [https://github.com/shiva9756ss-tech/shopease](https://github.com/shiva9756ss-tech/shopease)
 
 ---
 
